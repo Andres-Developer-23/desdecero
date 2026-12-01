@@ -16,15 +16,15 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@playwright/test": "1.64.1",
+    "@playwright/test": "1.65.1",
     "codemirror": "5.65.21",
     "esbuild": "0.28.2",
-    "eslint": "10.13.0",
-    "globals": "17.13.0",
-    "prettier": "3.9.10",
-    "pyodide": "314.0.7",
+    "eslint": "10.16.0",
+    "globals": "17.14.0",
+    "prettier": "3.10.1",
+    "pyodide": "314.0.8",
     "skulpt": "1.2.0",
-    "sql.js": "1.14.2",
+    "sql.js": "1.17.0",
     "yaml": "2.9.1"
   },
   "engines": {
